@@ -6,5 +6,5 @@ Welcome to the expiry-reminder wiki!
 3. Inventory listing
 
 # Technology
-1. use Neuron network
+1. use neural network
 2. use mobile phone as primary interface 
