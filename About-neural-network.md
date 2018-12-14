@@ -19,3 +19,16 @@ Grammatical error correction
 Signal processing
 
 Operating system management
+
+***
+activation function 
+* Sigmoid
+* Hyperbolic tangent
+* Hard limiting threshold
+* Linear
+
+***
+**Weights** represent the connections between neurons and they have the capability to amplify or attenuate incoming neural signals
+
+***
+**Bias**: for the artificial neuron to have an independent component that adds an extra signal to the activation function 
